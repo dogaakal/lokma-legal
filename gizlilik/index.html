@@ -75,8 +75,6 @@ işleriz. Bu özelliği kullanmamayı seçebilirsiniz.</p>
 <p><strong>d) Uygulama içeriği / kullanım verileri</strong></p>
 <ul>
 <li>Kaydettiğiniz tarifler, haftalık planlar, kiler (pantry) içeriği</li>
-<li>Yapay zekâ tarif önerisi istekleri (bebeğin ay cinsinden yaşı, seçtiğiniz
-malzeme adları, öğün türü, diyet kısıtları) ve üretilen öneri kayıtları</li>
 </ul>
 <p><strong>e) Abonelik / satın alma verileri</strong></p>
 <ul>
@@ -115,8 +113,8 @@ amacıyla satmıyoruz.</p>
 <td>Sözleşmenin ifası; sağlık verileri için <strong>açık rıza</strong> (m.6)</td>
 </tr>
 <tr>
-<td>Yapay zekâ tarif önerisi</td>
-<td>Yaş, malzeme, diyet kısıtları</td>
+<td>Kilerdeki malzemelere göre tarif bulma</td>
+<td>Bebeğin ay cinsinden yaşı, seçtiğiniz malzemeler</td>
 <td>Sözleşmenin ifası; talebiniz üzerine</td>
 </tr>
 <tr>
@@ -162,12 +160,6 @@ Aşağıdaki <strong>veri işleyenleri</strong> yalnızca uygulamayı çalışt�
 <td>AB (İrlanda)</td>
 </tr>
 <tr>
-<td><strong>Anthropic (Claude API)</strong></td>
-<td>Yapay zekâ tarif önerisi üretimi</td>
-<td>Bebeğin yaşı (ay), malzeme adları, diyet kısıtları — <strong>ad/e-posta gönderilmez</strong></td>
-<td>ABD</td>
-</tr>
-<tr>
 <td><strong>PostHog</strong></td>
 <td>Anonim/takma adlı kullanım analitiği</td>
 <td>Olay verileri, kullanıcı kimliği (rumuz), dil</td>
@@ -187,15 +179,15 @@ Aşağıdaki <strong>veri işleyenleri</strong> yalnızca uygulamayı çalışt�
 </tr>
 </tbody></table>
 <p>ABD&#39;ye veri aktarımı, KVKK m.9 kapsamında <strong>açık rızanıza</strong> ve/veya uygun
-güvenceli sözleşmelere dayanılarak yapılır. Yapay zekâ önerisinde kişisel
-kimlik bilgisi (ad, e-posta) Anthropic&#39;e <strong>gönderilmez</strong> (veri minimizasyonu).</p>
+güvenceli sözleşmelere dayanılarak yapılır. Kilerdeki malzemelere göre tarif
+bulma, Supabase üzerindeki kendi tarif veritabanımızda yapılır; bu amaçla
+verileriniz başka bir hizmet sağlayıcıya gönderilmez.</p>
 <hr>
 <h2>4. Verileri ne kadar süre saklarız?</h2>
 <ul>
 <li>Hesap verileri: hesabınız aktif olduğu sürece.</li>
 <li>Hesabınızı sildiğinizde: profil, bebek profilleri, besin günlüğü, plan, kiler
-ve abonelik kaydı <strong>kalıcı olarak silinir</strong>; yapay zekâ öneri kayıtları
-kimliğinizden arındırılır.</li>
+ve abonelik kaydı <strong>kalıcı olarak silinir</strong>.</li>
 <li>Yasal saklama yükümlülüğü bulunan veriler (örn. fatura/abonelik kayıtları)
 ilgili mevzuattaki süre boyunca saklanabilir.</li>
 </ul>
@@ -228,8 +220,7 @@ güvenlik (RLS) ile her kullanıcının yalnızca kendi verisine sınırlanır.<
 <hr>
 <h2>8. Tıbbi sorumluluk reddi</h2>
 <p>Lokma bir <strong>bilgilendirme ve organizasyon aracıdır</strong>, tıbbi cihaz veya tıbbi
-tavsiye değildir. İçerik (yaş bazlı kesim rehberleri, tarifler, yapay zekâ
-önerileri dâhil) hekim, diyetisyen veya çocuk sağlığı uzmanının değerlendirmesinin
+tavsiye değildir. İçerik (yaş bazlı kesim rehberleri ve tarifler dâhil) hekim, diyetisyen veya çocuk sağlığı uzmanının değerlendirmesinin
 yerini tutmaz. Detay için bkz. <a href="https://dogaakal.github.io/lokma-legal/tibbi-feragatname/">Tıbbi Feragatname</a>.</p>
 <hr>
 <h2>9. Değişiklikler</h2>
